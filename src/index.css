@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme {
+  /* Colores oscuros para el fondo */
+  --color-dark-500: #45475a;
+  --color-dark-600: #313244;
+  --color-dark-700: #1e1e2e;
+  --color-dark-800: #181825;
+  --color-dark-900: #11111b;
+
+  /* Colores de acento */
+  --color-primary: #89b4fa;
+  --color-primary-hover: #74a8f7;
+  --color-success: #a6e3a1;
+  --color-warning: #f9e2af;
+  --color-danger: #f38ba8;
+
+  /* Grises para texto */
+  --color-gray-300: #cdd6f4;
+  --color-gray-400: #a6adc8;
+  --color-gray-500: #6c7086;
+}
