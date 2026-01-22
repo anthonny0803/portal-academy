@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Laravel specific
+/vendor
+/storage/*.key
+/storage/logs/*
+bootstrap/cache/*
